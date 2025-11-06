@@ -7,7 +7,10 @@
         <element id="directory" name="classes">
           <element id="module-output" name="mypetstoremy" />
         </element>
-        <element id="directory" name="lib" />
+        <element id="directory" name="lib">
+          <element id="library" level="project" name="jsp-api" />
+          <element id="library" level="project" name="jstl" />
+        </element>
       </element>
     </root>
   </artifact>
