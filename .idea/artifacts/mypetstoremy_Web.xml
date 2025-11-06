@@ -1,0 +1,8 @@
+<component name="ArtifactManager">
+  <artifact type="war" name="mypetstoremy:Web">
+    <output-path>$PROJECT_DIR$/out/artifacts/mypetstoremy_Web</output-path>
+    <root id="archive" name="mypetstoremy_Web.war">
+      <element id="artifact" artifact-name="mypetstoremy:Web exploded" />
+    </root>
+  </artifact>
+</component>

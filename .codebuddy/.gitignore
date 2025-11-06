@@ -1,0 +1,8 @@
+# File-based project format
+*.iws
+
+#InteliJ
+out/
+
+#IDEA 项目文件
+.idea
